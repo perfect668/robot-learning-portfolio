@@ -1,0 +1,4 @@
+artifacts/
+models/
+tensorboard/
+monitor.csv

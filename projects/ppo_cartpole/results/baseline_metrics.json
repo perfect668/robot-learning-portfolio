@@ -1,0 +1,10 @@
+{
+  "model": "artifacts/baseline/models/best_model.zip",
+  "episodes": 50,
+  "seed": 100,
+  "mean_reward": 499.24,
+  "std_reward": 3.203498088028148,
+  "min_reward": 481.0,
+  "max_reward": 500.0,
+  "mean_episode_length": 499.24
+}
